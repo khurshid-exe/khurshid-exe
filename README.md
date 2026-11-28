@@ -1,4 +1,4 @@
-### Hi there, I'm Xurshid Baxshulloyev 👋🛡️
+### Hi there, I'm Khurshid Bakhshulloyev 👋🛡️
 
 **Aspiring SOC Analyst (Blue Team) | Cybersecurity & Programming Student | Linux & Python Enthusiast**
 
