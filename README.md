@@ -35,4 +35,4 @@ I am a first-year IT & Programming student focused on **Defensive Security (Blue
 
 ---
 
-![Xurshid's GitHub Stats](https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight)
+![Xurshid's GitHub Stats](https://github-readme-stats.vercel.app/api?username=khurshid-exe&show_icons=true&theme=tokyonight)
